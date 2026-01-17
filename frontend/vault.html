@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Your Vault</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<nav class="navbar navbar-dark bg-dark px-3">
+    <span class="navbar-brand">🔐 Secure Vault</span>
+    <button class="btn btn-outline-light btn-sm" onclick="logout()">Logout</button>
+</nav>
+
+<div class="container py-4">
+
+    <!-- SEARCH -->
+    <input
+        type="text"
+        id="search"
+        class="form-control mb-4"
+        placeholder="Search services..."
+        onkeyup="filterEntries()"
+    >
+
+    <div class="row">
+
+        <!-- ADD ENTRY -->
+        <div class="col-md-4">
+            <h5>Add New Entry</h5>
+
+            <input id="service" class="form-control mb-2" placeholder="Service">
+            <input id="username" class="form-control mb-2" placeholder="Username">
+
+            <!-- PASSWORD INPUT -->
+            <input id="password" class="form-control mb-2" placeholder="Password">
+
+            <!-- GENERATOR CONTROLS -->
+            <div class="d-flex align-items-center mb-2">
+                <input
+                    type="number"
+                    id="length"
+                    class="form-control me-2"
+                    value="16"
+                    min="8"
+                    max="64"
+                >
+                <button class="btn btn-outline-secondary"
+                    onclick="generatePassword()">Generate</button>
+            </div>
+
+            <div class="form-check mb-3">
+                <input class="form-check-input" type="checkbox" id="symbols" checked>
+                <label class="form-check-label">Include symbols</label>
+            </div>
+
+            <button class="btn btn-success w-100" onclick="add()">Save Entry</button>
+        </div>
+
+        <!-- VAULT LIST -->
+        <div class="col-md-8">
+            <h5>Your Passwords</h5>
+            <ul class="list-group" id="list"></ul>
+        </div>
+
+    </div>
+</div>
+
+<script src="js/vault.js"></script>
+</body>
+</html>

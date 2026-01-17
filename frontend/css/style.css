@@ -1,0 +1,33 @@
+body {
+    background: linear-gradient(135deg, #141e30, #243b55);
+    font-family: system-ui, sans-serif;
+}
+
+.vault-card {
+    width: 400px;
+    border-radius: 16px;
+}
+
+.navbar {
+    border-radius: 0 0 12px 12px;
+}
+
+.list-group-item {
+    border-radius: 10px;
+    margin-bottom: 8px;
+}
+
+.entry-item {
+    border-radius: 12px;
+    margin-bottom: 10px;
+}
+
+.btn-link {
+    padding: 0;
+    font-size: 0.8rem;
+}
+
+
+
+
+
